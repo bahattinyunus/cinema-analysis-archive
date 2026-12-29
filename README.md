@@ -5,9 +5,6 @@
 
 # 🎬 Evrensel Sinema Arşivi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Dijital Bir Seyyahın Gözünden Dünya Sineması ve Görsel Mühendislik Külliyatı*
 
 [![Status](https://img.shields.io/badge/Status-Yüzde_60_Eşiği_Aşıldı-blue?style=for-the-badge)](https://github.com/arch-yunus/Evrensel-Sinema-Arsivi)
